@@ -1,0 +1,5 @@
+services:
+  data-anomaly-pipeline:
+    build: .
+    volumes:
+      - ./output:/app/output
